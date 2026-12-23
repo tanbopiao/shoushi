@@ -66,3 +66,12 @@ python3 test_shoushi.py   # 17 项：解析/构造/主机闸门/假服务往返/
 ## 许可证
 
 MIT。上游 caldav-mcp 为 MIT，本仓致谢其设计，代码为独立实现。
+
+## Agent 一键接入
+
+```bash
+python shoushi.py calendars                          # 列出日历
+```
+
+- 自装手册：[docs/agent-setup.md](docs/agent-setup.md)
+- 技能卡：[SKILL.md](SKILL.md)
